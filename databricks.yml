@@ -13,10 +13,10 @@ resources:
       # Typical node types on AWS include i3.xlarge; 
       # Standard_D3_v2 on Azure;
       # n1-standard-4 on Google Cloud.      
-      node_type_id: i3.xlarge
+      node_type_id: Standard_D3_v2
       data_security_mode: SINGLE_USER
       runtime_engine: PHOTON
-      autotermination_minutes: 30
+      autotermination_minutes: 10
       # custom_tags:
       #   ResourceClass: SingleNode
       # spark_conf:
@@ -47,7 +47,7 @@ resources:
             # Typical node types on AWS include i3.xlarge; 
             # Standard_D3_v2 on Azure;
             # n1-standard-4 on Google Cloud.
-            node_type_id: i3.xlarge
+            node_type_id: Standard_D3_v2
             autoscale:
               min_workers: 1
               max_workers: 2
@@ -60,7 +60,7 @@ resources:
       display_name: 'Collision Analytics'
       file_path: 3-Collision Analytics.lvdash.json
       # warehouse_id: ${var.warehouse_id}        
-      warehouse_id: 4b9b953939869799
+      warehouse_id: 9b6f4a17ae52c3a2
                 
 
   # apps:
@@ -73,4 +73,5 @@ targets:
   dev:
     workspace:
       #host: https://adb-984752964297111.11.azuredatabricks.net
-      host: https://e2-demo-field-eng.cloud.databricks.com/
+      #host: https://e2-demo-field-eng.cloud.databricks.com/
+      host: https://adb-1394816363245371.11.azuredatabricks.net
